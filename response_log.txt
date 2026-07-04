@@ -1,0 +1,17 @@
+[2026-03-10 09:32:40] DoS detected | Source=192.168.10.11 | Destination=10.0.0.3 | Confidence=0.93 | Detection Time=15.18 ms | Action=Blocked
+[2026-03-10 09:32:48] DoS detected | Source=192.168.10.13 | Destination=10.0.0.5 | Confidence=0.93 | Detection Time=17.28 ms | Action=Blocked
+[2026-03-10 09:32:54] DoS detected | Source=192.168.10.14 | Destination=10.0.0.6 | Confidence=0.94 | Detection Time=7.7 ms | Action=Blocked
+[2026-03-10 09:33:01] DoS detected | Source=192.168.10.10 | Destination=10.0.0.7 | Confidence=0.97 | Detection Time=14.21 ms | Action=Blocked
+[2026-03-10 09:33:09] DoS detected | Source=192.168.10.12 | Destination=10.0.0.9 | Confidence=0.96 | Detection Time=17.08 ms | Action=Blocked
+[2026-03-10 09:33:15] DoS detected | Source=192.168.10.13 | Destination=10.0.0.10 | Confidence=0.99 | Detection Time=7.9 ms | Action=Already Blocked
+[2026-03-10 09:33:26] DoS detected | Source=192.168.10.11 | Destination=10.0.0.13 | Confidence=0.99 | Detection Time=7.13 ms | Action=Already Blocked
+[2026-03-10 09:33:42] DoS detected | Source=192.168.10.11 | Destination=10.0.0.18 | Confidence=0.96 | Detection Time=15.98 ms | Action=Already Blocked
+[2026-03-10 09:33:47] DoS detected | Source=192.168.10.12 | Destination=10.0.0.19 | Confidence=0.95 | Detection Time=9.16 ms | Action=Already Blocked
+[2026-03-10 09:33:56] DoS detected | Source=192.168.10.14 | Destination=10.0.0.21 | Confidence=0.95 | Detection Time=9.74 ms | Action=Already Blocked
+[2026-03-10 09:34:05] DoS detected | Source=192.168.10.11 | Destination=10.0.0.23 | Confidence=0.95 | Detection Time=8.33 ms | Action=Already Blocked
+[2026-03-10 09:34:25] DoS detected | Source=192.168.10.12 | Destination=10.0.0.29 | Confidence=0.97 | Detection Time=14.02 ms | Action=Already Blocked
+[2026-03-10 09:34:32] DoS detected | Source=192.168.10.13 | Destination=10.0.0.30 | Confidence=0.95 | Detection Time=10.99 ms | Action=Already Blocked
+[2026-03-10 09:34:47] DoS detected | Source=192.168.10.13 | Destination=10.0.0.35 | Confidence=0.97 | Detection Time=15.18 ms | Action=Already Blocked
+[2026-03-10 09:34:57] DoS detected | Source=192.168.10.11 | Destination=10.0.0.38 | Confidence=0.94 | Detection Time=10.08 ms | Action=Already Blocked
+[2026-03-10 09:35:14] DoS detected | Source=192.168.10.11 | Destination=10.0.0.43 | Confidence=0.97 | Detection Time=7.61 ms | Action=Already Blocked
+[2026-03-10 09:35:22] DoS detected | Source=192.168.10.13 | Destination=10.0.0.45 | Confidence=0.94 | Detection Time=9.56 ms | Action=Already Blocked

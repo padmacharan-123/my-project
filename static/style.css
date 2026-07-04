@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.header {
+    text-align: center;
+    padding: 24px 16px;
+    background: #111827;
+    border-bottom: 2px solid #1f2937;
+}
+
+.header h1 {
+    margin: 0;
+    color: #22c55e;
+    font-size: 28px;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    padding: 16px;
+}
+
+.card {
+    background: #1e293b;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    color: #93c5fd;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 0;
+    color: #22c55e;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    padding: 16px;
+}
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 0 16px 16px 16px;
+}
+
+.panel {
+    background: #1e293b;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #fbbf24;
+    font-size: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #0f172a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background: #1d4ed8;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #111827;
+}
+
+.alert-box,
+.details-box,
+.response-box {
+    background: #0f172a;
+    border-radius: 12px;
+    padding: 14px;
+    min-height: 110px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.alert-box.normal {
+    border-left: 6px solid #22c55e;
+}
+
+.alert-box.attack {
+    border-left: 6px solid #ef4444;
+    background: #2b1111;
+}
+
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.history-list li {
+    background: #0f172a;
+    border-left: 5px solid #22c55e;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .main-grid,
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}

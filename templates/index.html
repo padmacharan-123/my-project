@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XGBoost Cybersecurity Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <h1>XGBoost Cybersecurity Threat Detection Dashboard</h1>
+        <p>AI-powered DoS detection and automated response</p>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Total Traffic</h3>
+            <p id="totalTraffic">0</p>
+        </div>
+        <div class="card">
+            <h3>Attacks Detected</h3>
+            <p id="attacksDetected">0</p>
+        </div>
+        <div class="card">
+            <h3>Benign Traffic</h3>
+            <p id="benignTraffic">0</p>
+        </div>
+        <div class="card">
+            <h3>Blocked IPs</h3>
+            <p id="blockedIps">0</p>
+        </div>
+        <div class="card">
+            <h3>Avg Detection Time</h3>
+            <p id="avgDetectionTime">0 ms</p>
+        </div>
+    </section>
+
+    <section class="main-grid">
+        <div class="panel large-panel">
+            <h2>Live Traffic Stream</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Source IP</th>
+                        <th>Destination IP</th>
+                        <th>Protocol</th>
+                        <th>Packet Rate</th>
+                        <th>Prediction</th>
+                    </tr>
+                </thead>
+                <tbody id="trafficTable"></tbody>
+            </table>
+        </div>
+
+        <div class="panel">
+            <h2>Threat Alert</h2>
+            <div id="alertBox" class="alert-box normal">
+                Waiting for traffic...
+            </div>
+
+            <h2>Threat Details</h2>
+            <div id="detailsBox" class="details-box">
+                No event yet.
+            </div>
+        </div>
+    </section>
+
+    <section class="bottom-grid">
+        <div class="panel">
+            <h2>Automatic Response</h2>
+            <div id="responseBox" class="response-box">
+                No response triggered yet.
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Response History</h2>
+            <ul id="historyList" class="history-list"></ul>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
